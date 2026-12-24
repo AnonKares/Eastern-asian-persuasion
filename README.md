@@ -1,5 +1,8 @@
 # Eastern asian persuasion
 
+for the chatting socials check stoat link:
+- https://stt.gg/YyXZSY3C
+
 a branch of ERA and weasc
 
 HEFAP-HPEAMP-HREAMP
